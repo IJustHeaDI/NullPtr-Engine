@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icon-nullptr-128.png" width="96" alt="NullPtr Engine icon">
+  <img src="icon-nullptr-128.png" width="96" alt="NullPtr Engine icon">
 </p>
 
 <h1 align="center">NullPtr Engine</h1>
@@ -10,12 +10,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/OWNER/NullPtr-Engine/releases/latest"><b>⬇ Download the latest release</b></a> ·
+  <a href="https://github.com/IJustHeaDI/NullPtr-Engine/releases/latest"><b>⬇ Download the latest release</b></a> ·
   <a href="https://adlegacy.dev">Website</a> ·
   <a href="https://t.me/ad_tbc">Telegram</a>
 </p>
 
-![NullPtr Engine](assets/nullptr-ui.png)
+![NullPtr Engine](nullptr-ui.png)
 
 ## What it does
 
@@ -46,7 +46,7 @@ NullPtr Engine refuses to attach to a process that has a known anti-cheat module
 
 ## Install
 
-1. Download `NullPtr_Engine_win64.zip` from [Releases](https://github.com/OWNER/NullPtr-Engine/releases/latest).
+1. Download `NullPtr_Engine_win64.zip` from [Releases](https://github.com/IJustHeaDI/NullPtr-Engine/releases/latest).
 2. Unpack anywhere and run `NullPtr Engine.exe`. No installer, settings are stored next to the program.
 
 **Antivirus note.** Memory tools read and write other processes, so heuristic engines sometimes flag them. Microsoft Defender may report a machine-learning detection (`Wacatac.!ml`) for this unsigned build; it has been submitted to Microsoft as a false positive. You can check the archive hash below.
