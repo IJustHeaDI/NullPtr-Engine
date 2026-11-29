@@ -28,6 +28,14 @@ You find a value in a game (health, money, ammo), and NullPtr Engine turns it in
 - **Player character window.** For Unreal, Unity and REDengine games NullPtr reads the engine's own field names and binds cells **by name** — Health, Stamina, money, ammo — eternal right away. Ready-made cheats on top of the list find their place in the game code by signature.
 - **Speedhack, freezing, hotkeys, scripts, localization.**
 
+### Player character window
+
+![Player character window](hero-window.png)
+
+*The "Player character" window for a REDengine game: ready-made code patches on top, the engine's own fields below. Tick what you need and press "Checked to table".*
+
+Related menu items: **Object of the cell: class and fields** (inspect the object a cell belongs to, export it to `.h` / `.cpp`) and **Add an item to the game inventory** (Unreal Engine).
+
 ## Speed
 
 Pointer search time, upper bound, confirmed on release across a wide range of hardware:
