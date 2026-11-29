@@ -54,14 +54,14 @@ NullPtr Engine refuses to attach to a process that has a known anti-cheat module
 
 ## Install
 
-1. Download `NullPtr_Engine_win64.zip` from [Releases](https://github.com/IJustHeaDI/NullPtr-Engine/releases/latest).
+1. Download `NullPtr.Engine.zip` from [Releases](https://github.com/IJustHeaDI/NullPtr-Engine/releases/latest).
 2. Unpack anywhere and run `NullPtr Engine.exe`. No installer, settings are stored next to the program.
 
 **Antivirus note.** Memory tools read and write other processes, so heuristic engines sometimes flag them. Microsoft Defender may report a machine-learning detection (`Wacatac.!ml`) for this unsigned build; it has been submitted to Microsoft as a false positive. You can check the archive hash below.
 
 | File | SHA-256 |
 |---|---|
-| NullPtr_Engine_win64.zip (0.8.2.8) | `382b3e31adfc8cc0de7fd62a61bd42504e3a54a91acf631ff4108090e43601f4` |
+| NullPtr.Engine.zip (0.8.2.8) | `382b3e31adfc8cc0de7fd62a61bd42504e3a54a91acf631ff4108090e43601f4` |
 
 ## Links
 
