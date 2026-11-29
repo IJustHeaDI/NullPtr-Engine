@@ -61,7 +61,7 @@ NullPtr Engine refuses to attach to a process that has a known anti-cheat module
 
 | File | SHA-256 |
 |---|---|
-| NullPtr_Engine_win64.zip (0.8.2.8) | `7a68e652d24bd978a4d19375b6e0f8ffd23dec252f9539a7c04a84a2509dcb57` |
+| NullPtr_Engine_win64.zip (0.8.2.8) | `382b3e31adfc8cc0de7fd62a61bd42504e3a54a91acf631ff4108090e43601f4` |
 
 ## Links
 
